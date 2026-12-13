@@ -1,6 +1,6 @@
 # Digital-Signal-Processing--FIR-BAND-PASS-FILTER-DESIGN
 ## AIM:
-To generate design of Band Pass FIR digital filter using Window.
+To generate design of Band Pass FIR digital filter using  Hanning Window.
 ## Software Required:
 MAT LAB R2012.
 ## Algorithm:
